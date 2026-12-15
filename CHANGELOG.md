@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## [Unreleased]
 
+### Added
+
+- Schked 2.0 support.
+
 ## 0.2.1 (2024-04-05)
 
 ### Fixed
